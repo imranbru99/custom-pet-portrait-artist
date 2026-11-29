@@ -250,5 +250,7 @@ Staff: studio-facing updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
